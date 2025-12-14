@@ -1,5 +1,6 @@
 const planets = ["solen", "merkurius", "venus", "jorden", "mars", "jupiter", "saturnus", "uranus", "neptunus"];
-
+//itererar igenom alla planeter med en forEach sats istället för att skapa en eventlistener för varje planet
+//DOM-manipulation med HTML elmenten (bilderna på planeterna)
 planets.forEach(planetId => {
     const element = document.getElementById(planetId);
     if (element) {
@@ -48,7 +49,7 @@ planets.forEach(planetId => {
                         <p>Omkrets: ${planetData.circumference || "N/A"} km</p>
                         <p>Temperatur: ${tempInfo}</p>
                         <p>Avstånd från Solen: ${planetData.distance || "N/A"} km</p>
-                        <p>Orbitalperiod: ${planetData.orbitalPeriod || "N/A"} jorddygn</p>
+                        <p>Orbitalperiod: ${planetData.orbitalPeriod || "N/A"} dygn</p>
                         <p>Beskrivning: ${planetData.desc || "Ingen data"}</p>
                         <p>Månar: ${moonsInfo}</p>
                     </div>
