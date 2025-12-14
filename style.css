@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+   margin: 0px;
+   padding: 0px;
+}
+
+body {
+  background-image: linear-gradient(to right, rgb(19, 4, 43) , rgb(31, 18, 146));
+}
+
+h1, h2 {
+    color: rgb(214, 227, 245);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    margin-top: 1em;
+}
+p{
+    font-size: medium;
+    color: #a9e0ff;
+}
+
+.flex-solsystem{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    height: 40em;
+    /* border: solid rgb(16, 7, 83); */
+    
+}
+
+img {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.planet-card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 1500px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    font-family: sans-serif;
+    margin: auto;
+    margin-bottom: 3em;
+    padding: 1em;
+}
